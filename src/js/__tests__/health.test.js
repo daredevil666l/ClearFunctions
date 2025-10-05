@@ -1,7 +1,7 @@
 import getHealthStatus from "../health";
 
 describe('getHealthStatus', () => {
-    test('should return "heathy" when health is above 50', () => {
+    test('should return "healthy" when health is above 50', () => {
         const character = {name: 'Маг', health: 90};
         const result = getHealthStatus(character);
         expect(result).toBe('healthy');
